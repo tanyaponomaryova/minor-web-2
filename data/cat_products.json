@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Игрушка-мышка для кошек с хвостиком",
+    "producer": "Pirocats",
+    "rating": 4.9,
+    "img": "./img/1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Влажный корм AlphaPet с кроликом, паштет, 80 г",
+    "producer": "AlphaPet",
+    "rating": 4.9,
+    "img": "./img/2.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Влажный корм AlphaPet WOW с ягнёнком и потрошками в соусе",
+    "producer": "AlphaPet",
+    "rating": 5,
+    "img": "./img/3.png"
+  },
+  {
+    "id": 4,
+    "name": "Лакомство Jarvi «Мясные колбаски» с уткой и кроликом",
+    "producer": "Jarvi",
+    "rating": 4.8,
+    "img": "./img/4.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Лакомство Jarvi «Крем-суп с филе трески»",
+    "producer": "Jarvi",
+    "rating": 4.9,
+    "img": "./img/5.webp"
+  },
+  {
+    "id": 6,
+    "name": "Крем-лакомство AlphaPet Superpremium с кроликом и яблоком, 4 × 12 г",
+    "producer": "AlphaPet",
+    "rating": 5.0,
+    "img": "./img/6.png"
+  },
+  {
+    "id": 7,
+    "name": "Палочки мататаби для кошек",
+    "producer": "Без бренда (маркетплейс)",
+    "rating": 4.4,
+    "img": "./img/7.webp"
+  },
+  {
+    "id": 8,
+    "name": "Пружинки",
+    "producer": "Без бренда",
+    "rating": 4.8,
+    "img": "./img/8.jfif"
+  },
+  {
+    "id": 9,
+    "name": "Лакомые палочки для кошек с форелью и лососем",
+    "producer": "Мнямс",
+    "rating": 4.9,
+    "img": "./img/9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Лакомство Dreamies — подушечки с индейкой",
+    "producer": "Dreamies",
+    "rating": 5.0,
+    "img": "./img/10.webp"
+  }
+]

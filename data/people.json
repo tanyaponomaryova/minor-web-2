@@ -1,0 +1,29 @@
+{
+  "educational_program": {
+    "title": "Дизайн",
+    "description": "Образовательная программа «Дизайн» Национального исследовательского университета «Высшая школа экономики» (Санкт-Петербург). Программа направлена на подготовку специалистов в области дизайна.",
+    "website_url": "https://spb.hse.ru/ba/designs/"
+  },
+
+  "student": {
+    "photo": "./img/me.png",
+    "full_name": "Пономарева Татьяна Дмитриевна",
+    "email": "tat.ponom2004@gmail.com",
+    "control_1_url": null,
+    "control_2_url": null
+  },
+
+  "programme_head": {
+    "photo": "./img/kharshak.jfif",
+    "full_name": "Харшак Дмитрий Андреевич",
+    "email": "dkharshak@hse.ru",
+    "page_url": "https://www.hse.ru/staff/kharshak/"
+  },
+
+  "programme_manager": {
+    "photo": "./img/prischak.jpeg",
+    "full_name": "Прищак Анна Викторовна",
+    "email": "aprischak@hse.ru",
+    "page_url": "https://www.hse.ru/staff/prishchak"
+  }
+}
