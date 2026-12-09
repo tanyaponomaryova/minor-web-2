@@ -5,11 +5,11 @@ fetch('./data/people.json')
     console.log(data);
 
     // Находим блок для информации об образовательной программе
-    const programNode = document.querySelector('#program_info');
+    const programNode = document.querySelector('#program');
 
     // Выводим информацию об образовательной программе
     programNode.innerHTML = `
-      <div class="card w-100 mb-4">
+      <div class="card">
         <div class="card-body">
 
           <h2 class="card-title">
@@ -55,15 +55,15 @@ fetch('./data/people.json')
     peopleNode.innerHTML = people
       .map(
         (person) => `
-        <div class="card" style="width: 18rem;">
+        <div class="col">
+        <div class="card h-100">
 
           <!-- Изображение -->
           <div class="bg-light text-center">
             <img
-              src="${person.photo || './img/no_photo.png'}"
+              src="${person.photo}"
               alt="${person.full_name}"
-              class="w-100"
-              style="height: 200px; object-fit: contain;"
+              class="w-100 card-photo"
             />
           </div>
 
@@ -110,6 +110,7 @@ fetch('./data/people.json')
             }
 
           </div>
+        </div>
         </div>
       `
       )

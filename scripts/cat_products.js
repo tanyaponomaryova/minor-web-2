@@ -1,7 +1,7 @@
-// Запрашиваем и загружаем данные о товарах из файла shop.json.
+// Запрашиваем и загружаем данные о товарах из файла cat_products.json.
 fetch('./data/cat_products.json')
   .then((response) => response.json())
-  // Параметр data — массив объектов-товаров (сейчас в shop.json их 11),
+  // Параметр data — массив объектов-товаров (сейчас в cat_products.json их 11),
   .then((data) => {
     console.log(data);
 
@@ -9,15 +9,15 @@ fetch('./data/cat_products.json')
     document.querySelector('#node_for_insert').innerHTML = data
       .map(
         (product) => `
-        <div class="card" style="width: 18rem;">
+        <div class="col">
+        <div class="card h-100">
 
             <!-- Изображение -->
             <div class="bg-light text-center">
                 <img
                     src="${product.img}"
                     alt="${product.name}"
-                    class="w-100"
-                    style="height: 200px; object-fit: contain;"
+                    class="w-100 card-photo"
                 />
             </div>
 
@@ -37,6 +37,7 @@ fetch('./data/cat_products.json')
                 </p>
 
             </div>
+        </div>
         </div>
       `
       )

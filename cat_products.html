@@ -3,20 +3,69 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Галерея и таблица</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Любимые продукты Коржика</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
       crossorigin="anonymous"
     />
+    <link rel="stylesheet" href="style.css" />
   </head>
-
   <body>
-    <!-- Карточки товаров создаёт scripts/cat_products.js из data/cat_products.json -->
-    <div id="node_for_insert" class="d-flex flex-wrap gap-3"></div>
-  </body>
+    <!-- Всё содержимое страницы лежит в container: он центрирует контент -->
+    <div class="container">
+      <!-- Шапка сайта (одинаковая на всех страницах) -->
+      <header class="py-3">
+        <div
+          class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3"
+        >
+          <div>
+            <h1 class="mb-1">Кот Коржик</h1>
+            <p class="mb-0 text-muted">Учебный сайт о моём коте</p>
+          </div>
 
-  <script src="./scripts/cat_products.js" defer></script>
+          <!-- Навигация: класс active ставится только на ссылку текущей страницы -->
+          <nav class="nav nav-pills flex-wrap align-items-center">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a
+              href="cat_products.html"
+              class="nav-link active"
+              aria-current="page"
+              >Любимые продукты</a
+            >
+            <a href="program.html" class="nav-link">Моя учебная программа</a>
+            <a href="forms.html" class="nav-link">Форма</a>
+          </nav>
+        </div>
+      </header>
+      <hr />
+
+      <main>
+        <h2 id="top">Любимые продукты Коржика</h2>
+
+        <!-- Навигация внутри страницы (закладки) -->
+        <div class="d-flex flex-wrap gap-3 mb-3">
+          <a href="#products">Карточки продуктов</a>
+          <a href="#top">К началу страницы ↑</a>
+        </div>
+
+        <h3 id="products" class="mb-3">Карточки продуктов</h3>
+        <!-- Карточки создаёт scripts/cat_products.js из data/cat_products.json -->
+        <div
+          id="node_for_insert"
+          class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"
+        ></div>
+
+        <p class="mt-4"><a href="#top">К началу страницы ↑</a></p>
+      </main>
+
+      <!-- Подвал сайта -->
+      <footer class="border-top py-3 mt-4 text-center text-muted">
+        <p class="mb-1">Учебный проект по HTML и JavaScript.</p>
+        <p class="mb-0"><a href="index.html">Вернуться на главную</a></p>
+      </footer>
+    </div>
+    <script src="./scripts/cat_products.js"></script>
+  </body>
 </html>
